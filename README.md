@@ -98,13 +98,21 @@ http://localhost:5173
 
 ## Prerequisites
 Step 1: Clone the Repository
+
 Step 2: Set Up the Backend
+
 Step 3: Configure Environment Variables
+
 Step 4: Install Backend Dependencies
+
 Step 5: Start the Backend Server
+
 Step 6: Set Up the Frontend
+
 Step 7: Install Frontend Dependencies
+
 Step 8: Start the Frontend Server
+
 Step 9: Open the Application in Your Browser
 
 ## Project Objective
