@@ -28,12 +28,19 @@ Note: Some backend CRUD operations are still being developed.
 
 ##  Tech Stack
  React.js                 -> Frontend development 
+ 
  Vite                     -> Frontend development server and build tool 
+ 
  React Router             -> Client-side navigation 
+ 
  Node.js                  -> Backend runtime 
+ 
  Express.js               -> REST API and server-side routing 
+ 
  MongoDB                  -> Database 
+ 
  Mongoose                 -> MongoDB object modeling 
+ 
  React Hot Toast          -> Notifications 
 
 
